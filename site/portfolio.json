@@ -2,12 +2,12 @@
   "title": "Portfolio Tracker",
   "owner": "Vincent Nord Lundstr\u00f6m",
   "publicNote": "Anonymized stock trading data",
-  "generatedAt": "2026-11-30T10:00:30.264263+00:00",
+  "generatedAt": "2026-11-30T12:00:30.294372+00:00",
   "summary": {
     "accounts": 1,
     "holdings": 14,
     "totalAllocationPercent": 100.0,
-    "ytdPerformancePercent": 10.26
+    "ytdPerformancePercent": 10.24
   },
   "accounts": [
     {
@@ -18,64 +18,64 @@
           "name": "Investor B",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 145.43,
-          "allocationPercent": 24.5
+          "performancePercent": 146.42,
+          "allocationPercent": 24.56
         },
         {
           "name": "MPC Container Ships",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 22.22,
-          "allocationPercent": 13.0
+          "performancePercent": 22.52,
+          "allocationPercent": 13.01
         },
         {
           "name": "AstraZeneca",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 26.12,
-          "allocationPercent": 10.38
+          "performancePercent": 26.05,
+          "allocationPercent": 10.36
         },
         {
           "name": "Taiwan Semicond Mfg Co",
           "ticker": null,
           "type": "STOCK",
           "performancePercent": 57.36,
-          "allocationPercent": 10.06
+          "allocationPercent": 10.04
         },
         {
           "name": "Alphabet Inc Class C",
           "ticker": null,
           "type": "STOCK",
           "performancePercent": -15.24,
-          "allocationPercent": 7.76
+          "allocationPercent": 7.74
         },
         {
           "name": "Rolls-Royce Holdings PLC",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 16.06,
-          "allocationPercent": 7.32
+          "performancePercent": 17.16,
+          "allocationPercent": 7.38
         },
         {
           "name": "Nordea",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -3.89,
+          "performancePercent": -3.79,
           "allocationPercent": 5.03
         },
         {
           "name": "Evolution",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -43.64,
-          "allocationPercent": 4.95
+          "performancePercent": -43.69,
+          "allocationPercent": 4.93
         },
         {
           "name": "TORM A",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 17.31,
-          "allocationPercent": 4.93
+          "performancePercent": 16.85,
+          "allocationPercent": 4.9
         },
         {
           "name": "IonQ",
@@ -110,7 +110,7 @@
           "ticker": null,
           "type": "STOCK",
           "performancePercent": -96.64,
-          "allocationPercent": 0.88
+          "allocationPercent": 0.87
         }
       ],
       "allocationPercent": 100.0
@@ -148,7 +148,7 @@
       "priceCurrency": "SEK",
       "sellPerformancePercent": null,
       "matchedHoldingPeriodDays": null,
-      "portfolioImpactPercent": 5.23
+      "portfolioImpactPercent": 5.22
     },
     {
       "name": "MPC Container Ships AS",
@@ -159,7 +159,7 @@
       "priceCurrency": "NOK",
       "sellPerformancePercent": 17.46,
       "matchedHoldingPeriodDays": 93,
-      "portfolioImpactPercent": 5.41
+      "portfolioImpactPercent": 5.4
     },
     {
       "name": "ALPHABET INC SHS CL C",
@@ -170,7 +170,7 @@
       "priceCurrency": "USD",
       "sellPerformancePercent": null,
       "matchedHoldingPeriodDays": null,
-      "portfolioImpactPercent": 9.15
+      "portfolioImpactPercent": 9.14
     },
     {
       "name": "NanoViricides Inc",
@@ -181,7 +181,7 @@
       "priceCurrency": "USD",
       "sellPerformancePercent": 22.34,
       "matchedHoldingPeriodDays": 227,
-      "portfolioImpactPercent": 3.68
+      "portfolioImpactPercent": 3.67
     },
     {
       "name": "Solid Power Inc.",
@@ -203,7 +203,7 @@
       "priceCurrency": "USD",
       "sellPerformancePercent": 94.56,
       "matchedHoldingPeriodDays": 1438,
-      "portfolioImpactPercent": 0.17
+      "portfolioImpactPercent": 0.16
     },
     {
       "name": "ETHZilla Corp",
@@ -225,7 +225,7 @@
       "priceCurrency": "SEK",
       "sellPerformancePercent": -5.27,
       "matchedHoldingPeriodDays": 5,
-      "portfolioImpactPercent": 5.22
+      "portfolioImpactPercent": 5.21
     }
   ]
 }
