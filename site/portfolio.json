@@ -2,12 +2,12 @@
   "title": "Portfolio Tracker",
   "owner": "Vincent Nord Lundstr\u00f6m",
   "publicNote": "Anonymized stock trading data",
-  "generatedAt": "2026-12-15T15:00:30.352278+00:00",
+  "generatedAt": "2026-12-15T18:00:30.687692+00:00",
   "summary": {
     "accounts": 1,
     "holdings": 14,
     "totalAllocationPercent": 100.0,
-    "ytdPerformancePercent": 10.3
+    "ytdPerformancePercent": 10.29
   },
   "accounts": [
     {
@@ -18,92 +18,92 @@
           "name": "Investor B",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 136.47,
-          "allocationPercent": 23.84
+          "performancePercent": 136.82,
+          "allocationPercent": 23.86
         },
         {
           "name": "MPC Container Ships",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 18.13,
-          "allocationPercent": 12.69
+          "performancePercent": 18.14,
+          "allocationPercent": 12.68
         },
         {
           "name": "AstraZeneca",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 27.53,
-          "allocationPercent": 10.6
+          "performancePercent": 26.85,
+          "allocationPercent": 10.54
         },
         {
           "name": "Taiwan Semicond Mfg Co",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 46.16,
-          "allocationPercent": 9.44
+          "performancePercent": 45.06,
+          "allocationPercent": 9.36
         },
         {
           "name": "Rolls-Royce Holdings PLC",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 25.93,
-          "allocationPercent": 8.02
+          "performancePercent": 25.77,
+          "allocationPercent": 8.0
         },
         {
           "name": "Alphabet Inc Class C",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -16.08,
-          "allocationPercent": 7.76
+          "performancePercent": -17.13,
+          "allocationPercent": 7.65
         },
         {
           "name": "TORM A",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 18.09,
-          "allocationPercent": 5.01
+          "performancePercent": 17.76,
+          "allocationPercent": 4.99
         },
         {
           "name": "Evolution",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -44.17,
-          "allocationPercent": 4.95
+          "performancePercent": -43.99,
+          "allocationPercent": 4.96
         },
         {
           "name": "Nordea",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -7.04,
-          "allocationPercent": 4.91
+          "performancePercent": -7.17,
+          "allocationPercent": 4.9
         },
         {
           "name": "IonQ",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -32.52,
-          "allocationPercent": 4.26
+          "performancePercent": -29.81,
+          "allocationPercent": 4.43
         },
         {
           "name": "Gevo",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -55.97,
-          "allocationPercent": 3.35
+          "performancePercent": -54.92,
+          "allocationPercent": 3.43
         },
         {
           "name": "CRISPR Therapeutics",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -25.42,
+          "performancePercent": -25.26,
           "allocationPercent": 2.34
         },
         {
           "name": "Cameco",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -36.75,
-          "allocationPercent": 1.87
+          "performancePercent": -35.71,
+          "allocationPercent": 1.9
         },
         {
           "name": "Saxlund Group",
@@ -126,7 +126,7 @@
       "priceCurrency": "NOK",
       "sellPerformancePercent": 27.9,
       "matchedHoldingPeriodDays": 760,
-      "portfolioImpactPercent": 1.68
+      "portfolioImpactPercent": 1.67
     },
     {
       "name": "M VEST WATER AS",
@@ -148,7 +148,7 @@
       "priceCurrency": "SEK",
       "sellPerformancePercent": null,
       "matchedHoldingPeriodDays": null,
-      "portfolioImpactPercent": 5.29
+      "portfolioImpactPercent": 5.28
     },
     {
       "name": "MPC Container Ships AS",
@@ -170,7 +170,7 @@
       "priceCurrency": "USD",
       "sellPerformancePercent": null,
       "matchedHoldingPeriodDays": null,
-      "portfolioImpactPercent": 9.24
+      "portfolioImpactPercent": 9.23
     },
     {
       "name": "NanoViricides Inc",
@@ -181,7 +181,7 @@
       "priceCurrency": "USD",
       "sellPerformancePercent": 22.34,
       "matchedHoldingPeriodDays": 227,
-      "portfolioImpactPercent": 3.72
+      "portfolioImpactPercent": 3.71
     },
     {
       "name": "Solid Power Inc.",
@@ -214,7 +214,7 @@
       "priceCurrency": "USD",
       "sellPerformancePercent": 2.12,
       "matchedHoldingPeriodDays": 165,
-      "portfolioImpactPercent": 3.63
+      "portfolioImpactPercent": 3.62
     },
     {
       "name": "BEAR OLJA X1.5 AVA 1",
