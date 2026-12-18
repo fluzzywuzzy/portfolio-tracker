@@ -2,7 +2,7 @@
   "title": "Portfolio Tracker",
   "owner": "Vincent Nord Lundstr\u00f6m",
   "publicNote": "Anonymized stock trading data",
-  "generatedAt": "2026-12-18T12:00:30.379759+00:00",
+  "generatedAt": "2026-12-18T15:00:30.488906+00:00",
   "summary": {
     "accounts": 1,
     "holdings": 14,
@@ -18,99 +18,99 @@
           "name": "Investor B",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 140.98,
-          "allocationPercent": 23.47
+          "performancePercent": 141.36,
+          "allocationPercent": 23.52
         },
         {
           "name": "MPC Container Ships",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 22.61,
-          "allocationPercent": 12.72
+          "performancePercent": 22.42,
+          "allocationPercent": 12.71
         },
         {
           "name": "Taiwan Semicond Mfg Co",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 62.57,
-          "allocationPercent": 10.14
+          "performancePercent": 59.76,
+          "allocationPercent": 9.97
         },
         {
           "name": "AstraZeneca",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 24.2,
-          "allocationPercent": 9.97
+          "performancePercent": 23.76,
+          "allocationPercent": 9.94
         },
         {
           "name": "Alphabet Inc Class C",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -12.44,
-          "allocationPercent": 7.82
+          "performancePercent": -13.03,
+          "allocationPercent": 7.77
         },
         {
           "name": "Rolls-Royce Holdings PLC",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 25.55,
-          "allocationPercent": 7.72
+          "performancePercent": 26.28,
+          "allocationPercent": 7.77
         },
         {
           "name": "TORM A",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 26.93,
-          "allocationPercent": 5.2
-        },
-        {
-          "name": "Evolution",
-          "ticker": null,
-          "type": "STOCK",
-          "performancePercent": -43.25,
-          "allocationPercent": 4.86
-        },
-        {
-          "name": "Nordea",
-          "ticker": null,
-          "type": "STOCK",
-          "performancePercent": -7.17,
-          "allocationPercent": 4.74
+          "performancePercent": 25.7,
+          "allocationPercent": 5.15
         },
         {
           "name": "IonQ",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -23.01,
-          "allocationPercent": 4.69
+          "performancePercent": -19.62,
+          "allocationPercent": 4.9
+        },
+        {
+          "name": "Evolution",
+          "ticker": null,
+          "type": "STOCK",
+          "performancePercent": -43.31,
+          "allocationPercent": 4.85
+        },
+        {
+          "name": "Nordea",
+          "ticker": null,
+          "type": "STOCK",
+          "performancePercent": -6.98,
+          "allocationPercent": 4.75
         },
         {
           "name": "Gevo",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -53.74,
-          "allocationPercent": 3.4
+          "performancePercent": -53.66,
+          "allocationPercent": 3.41
         },
         {
           "name": "CRISPR Therapeutics",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -21.08,
-          "allocationPercent": 2.39
+          "performancePercent": -23.39,
+          "allocationPercent": 2.32
         },
         {
           "name": "Cameco",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -32.68,
-          "allocationPercent": 1.93
+          "performancePercent": -32.78,
+          "allocationPercent": 1.92
         },
         {
           "name": "Saxlund Group",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -96.26,
-          "allocationPercent": 0.95
+          "performancePercent": -96.05,
+          "allocationPercent": 1.0
         }
       ],
       "allocationPercent": 100.0
@@ -214,7 +214,7 @@
       "priceCurrency": "USD",
       "sellPerformancePercent": 2.12,
       "matchedHoldingPeriodDays": 165,
-      "portfolioImpactPercent": 3.5
+      "portfolioImpactPercent": 3.51
     },
     {
       "name": "BEAR OLJA X1.5 AVA 1",
