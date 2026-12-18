@@ -2,7 +2,7 @@
   "title": "Portfolio Tracker",
   "owner": "Vincent Nord Lundstr\u00f6m",
   "publicNote": "Anonymized stock trading data",
-  "generatedAt": "2026-12-18T10:00:30.469745+00:00",
+  "generatedAt": "2026-12-18T12:00:30.379759+00:00",
   "summary": {
     "accounts": 1,
     "holdings": 14,
@@ -25,8 +25,8 @@
           "name": "MPC Container Ships",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 22.85,
-          "allocationPercent": 12.75
+          "performancePercent": 22.61,
+          "allocationPercent": 12.72
         },
         {
           "name": "Taiwan Semicond Mfg Co",
@@ -39,8 +39,8 @@
           "name": "AstraZeneca",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 24.3,
-          "allocationPercent": 9.98
+          "performancePercent": 24.2,
+          "allocationPercent": 9.97
         },
         {
           "name": "Alphabet Inc Class C",
@@ -53,29 +53,29 @@
           "name": "Rolls-Royce Holdings PLC",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 25.73,
-          "allocationPercent": 7.73
+          "performancePercent": 25.55,
+          "allocationPercent": 7.72
         },
         {
           "name": "TORM A",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 26.82,
+          "performancePercent": 26.93,
           "allocationPercent": 5.2
         },
         {
           "name": "Evolution",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -43.35,
-          "allocationPercent": 4.85
+          "performancePercent": -43.25,
+          "allocationPercent": 4.86
         },
         {
           "name": "Nordea",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -7.64,
-          "allocationPercent": 4.71
+          "performancePercent": -7.17,
+          "allocationPercent": 4.74
         },
         {
           "name": "IonQ",
@@ -159,7 +159,7 @@
       "priceCurrency": "NOK",
       "sellPerformancePercent": 17.46,
       "matchedHoldingPeriodDays": 93,
-      "portfolioImpactPercent": 5.27
+      "portfolioImpactPercent": 5.28
     },
     {
       "name": "ALPHABET INC SHS CL C",
