@@ -2,7 +2,7 @@
   "title": "Portfolio Tracker",
   "owner": "Vincent Nord Lundstr\u00f6m",
   "publicNote": "Anonymized stock trading data",
-  "generatedAt": "2026-12-25T15:00:30.545636+00:00",
+  "generatedAt": "2026-12-25T18:00:30.271624+00:00",
   "summary": {
     "accounts": 1,
     "holdings": 14,
@@ -60,7 +60,7 @@
           "name": "TORM A",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 30.55,
+          "performancePercent": 30.54,
           "allocationPercent": 5.27
         },
         {
@@ -170,7 +170,7 @@
       "priceCurrency": "USD",
       "sellPerformancePercent": null,
       "matchedHoldingPeriodDays": null,
-      "portfolioImpactPercent": 8.79
+      "portfolioImpactPercent": 8.8
     },
     {
       "name": "NanoViricides Inc",
