@@ -2,12 +2,12 @@
   "title": "Portfolio Tracker",
   "owner": "Vincent Nord Lundstr\u00f6m",
   "publicNote": "Anonymized stock trading data",
-  "generatedAt": "2026-12-25T10:00:30.327903+00:00",
+  "generatedAt": "2026-12-25T12:00:30.507653+00:00",
   "summary": {
     "accounts": 1,
     "holdings": 14,
     "totalAllocationPercent": 100.0,
-    "ytdPerformancePercent": 15.24
+    "ytdPerformancePercent": 15.23
   },
   "accounts": [
     {
@@ -19,13 +19,13 @@
           "ticker": null,
           "type": "STOCK",
           "performancePercent": 147.78,
-          "allocationPercent": 23.79
+          "allocationPercent": 23.78
         },
         {
           "name": "MPC Container Ships",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 24.75,
+          "performancePercent": 24.82,
           "allocationPercent": 12.76
         },
         {
@@ -39,28 +39,28 @@
           "name": "Taiwan Semicond Mfg Co",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 57.89,
+          "performancePercent": 58.04,
           "allocationPercent": 9.71
         },
         {
           "name": "Alphabet Inc Class C",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -8.36,
-          "allocationPercent": 8.06
+          "performancePercent": -8.28,
+          "allocationPercent": 8.07
         },
         {
           "name": "Rolls-Royce Holdings PLC",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 32.67,
-          "allocationPercent": 8.04
+          "performancePercent": 32.76,
+          "allocationPercent": 8.05
         },
         {
           "name": "TORM A",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 30.45,
+          "performancePercent": 30.53,
           "allocationPercent": 5.27
         },
         {
@@ -68,7 +68,7 @@
           "ticker": null,
           "type": "STOCK",
           "performancePercent": -42.68,
-          "allocationPercent": 4.84
+          "allocationPercent": 4.83
         },
         {
           "name": "Nordea",
@@ -81,28 +81,28 @@
           "name": "IonQ",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -28.01,
-          "allocationPercent": 4.32
+          "performancePercent": -27.94,
+          "allocationPercent": 4.33
         },
         {
           "name": "Gevo",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -52.22,
+          "performancePercent": -52.18,
           "allocationPercent": 3.46
         },
         {
           "name": "CRISPR Therapeutics",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -24.78,
+          "performancePercent": -24.71,
           "allocationPercent": 2.24
         },
         {
           "name": "Cameco",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -33.1,
+          "performancePercent": -33.04,
           "allocationPercent": 1.89
         },
         {
@@ -126,7 +126,7 @@
       "priceCurrency": "NOK",
       "sellPerformancePercent": 27.9,
       "matchedHoldingPeriodDays": 760,
-      "portfolioImpactPercent": 1.6
+      "portfolioImpactPercent": 1.59
     },
     {
       "name": "M VEST WATER AS",
