@@ -2,7 +2,7 @@
   "title": "Portfolio Tracker",
   "owner": "Vincent Nord Lundstr\u00f6m",
   "publicNote": "Anonymized stock trading data",
-  "generatedAt": "2026-12-25T12:00:30.507653+00:00",
+  "generatedAt": "2026-12-25T15:00:30.545636+00:00",
   "summary": {
     "accounts": 1,
     "holdings": 14,
@@ -19,13 +19,13 @@
           "ticker": null,
           "type": "STOCK",
           "performancePercent": 147.78,
-          "allocationPercent": 23.78
+          "allocationPercent": 23.77
         },
         {
           "name": "MPC Container Ships",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 24.82,
+          "performancePercent": 24.84,
           "allocationPercent": 12.76
         },
         {
@@ -60,7 +60,7 @@
           "name": "TORM A",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 30.53,
+          "performancePercent": 30.55,
           "allocationPercent": 5.27
         },
         {
@@ -170,7 +170,7 @@
       "priceCurrency": "USD",
       "sellPerformancePercent": null,
       "matchedHoldingPeriodDays": null,
-      "portfolioImpactPercent": 8.8
+      "portfolioImpactPercent": 8.79
     },
     {
       "name": "NanoViricides Inc",
