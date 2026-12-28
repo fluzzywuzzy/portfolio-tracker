@@ -2,7 +2,7 @@
   "title": "Portfolio Tracker",
   "owner": "Vincent Nord Lundstr\u00f6m",
   "publicNote": "Anonymized stock trading data",
-  "generatedAt": "2026-12-28T10:00:30.282563+00:00",
+  "generatedAt": "2026-12-28T12:00:30.379971+00:00",
   "summary": {
     "accounts": 1,
     "holdings": 14,
@@ -18,22 +18,22 @@
           "name": "Investor B",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 148.25,
-          "allocationPercent": 23.75
+          "performancePercent": 147.9,
+          "allocationPercent": 23.72
         },
         {
           "name": "MPC Container Ships",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 25.38,
-          "allocationPercent": 12.78
+          "performancePercent": 26.07,
+          "allocationPercent": 12.85
         },
         {
           "name": "AstraZeneca",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 25.71,
-          "allocationPercent": 9.91
+          "performancePercent": 25.54,
+          "allocationPercent": 9.9
         },
         {
           "name": "Taiwan Semicond Mfg Co",
@@ -53,29 +53,29 @@
           "name": "Rolls-Royce Holdings PLC",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 32.57,
-          "allocationPercent": 8.01
+          "performancePercent": 32.76,
+          "allocationPercent": 8.02
         },
         {
           "name": "TORM A",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 31.21,
+          "performancePercent": 31.15,
           "allocationPercent": 5.28
         },
         {
           "name": "Evolution",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -42.34,
+          "performancePercent": -42.28,
           "allocationPercent": 4.85
         },
         {
           "name": "Nordea",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -4.66,
-          "allocationPercent": 4.78
+          "performancePercent": -4.82,
+          "allocationPercent": 4.77
         },
         {
           "name": "IonQ",
@@ -109,8 +109,8 @@
           "name": "Saxlund Group",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -96.12,
-          "allocationPercent": 0.97
+          "performancePercent": -96.23,
+          "allocationPercent": 0.94
         }
       ],
       "allocationPercent": 100.0
