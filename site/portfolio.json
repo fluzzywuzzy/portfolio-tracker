@@ -2,7 +2,7 @@
   "title": "Portfolio Tracker",
   "owner": "Vincent Nord Lundstr\u00f6m",
   "publicNote": "Anonymized stock trading data",
-  "generatedAt": "2026-12-28T15:00:30.506761+00:00",
+  "generatedAt": "2026-12-28T18:00:30.575348+00:00",
   "summary": {
     "accounts": 1,
     "holdings": 14,
@@ -18,91 +18,91 @@
           "name": "Investor B",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 148.42,
-          "allocationPercent": 23.86
+          "performancePercent": 148.28,
+          "allocationPercent": 23.85
         },
         {
           "name": "MPC Container Ships",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 26.47,
-          "allocationPercent": 12.94
+          "performancePercent": 26.48,
+          "allocationPercent": 12.95
         },
         {
           "name": "AstraZeneca",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 26.05,
-          "allocationPercent": 9.98
+          "performancePercent": 25.88,
+          "allocationPercent": 9.97
         },
         {
           "name": "Taiwan Semicond Mfg Co",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 56.0,
-          "allocationPercent": 9.59
+          "performancePercent": 56.29,
+          "allocationPercent": 9.62
         },
         {
           "name": "Rolls-Royce Holdings PLC",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 32.67,
+          "performancePercent": 32.57,
           "allocationPercent": 8.05
         },
         {
           "name": "Alphabet Inc Class C",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -9.65,
-          "allocationPercent": 7.95
+          "performancePercent": -9.27,
+          "allocationPercent": 7.99
         },
         {
           "name": "TORM A",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 33.0,
-          "allocationPercent": 5.37
+          "performancePercent": 35.21,
+          "allocationPercent": 5.46
         },
         {
           "name": "Evolution",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -42.21,
+          "performancePercent": -42.22,
           "allocationPercent": 4.88
         },
         {
           "name": "Nordea",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -4.92,
-          "allocationPercent": 4.79
+          "performancePercent": -4.74,
+          "allocationPercent": 4.8
         },
         {
           "name": "IonQ",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -31.88,
+          "performancePercent": -32.0,
           "allocationPercent": 4.09
         },
         {
           "name": "Gevo",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -52.37,
-          "allocationPercent": 3.45
+          "performancePercent": -54.07,
+          "allocationPercent": 3.33
         },
         {
           "name": "CRISPR Therapeutics",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -25.53,
-          "allocationPercent": 2.22
+          "performancePercent": -25.88,
+          "allocationPercent": 2.21
         },
         {
           "name": "Cameco",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -33.75,
+          "performancePercent": -33.88,
           "allocationPercent": 1.87
         },
         {
@@ -148,7 +148,7 @@
       "priceCurrency": "SEK",
       "sellPerformancePercent": null,
       "matchedHoldingPeriodDays": null,
-      "portfolioImpactPercent": 5.03
+      "portfolioImpactPercent": 5.04
     },
     {
       "name": "MPC Container Ships AS",
@@ -170,7 +170,7 @@
       "priceCurrency": "USD",
       "sellPerformancePercent": null,
       "matchedHoldingPeriodDays": null,
-      "portfolioImpactPercent": 8.8
+      "portfolioImpactPercent": 8.81
     },
     {
       "name": "NanoViricides Inc",
