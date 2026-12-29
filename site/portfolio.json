@@ -2,12 +2,12 @@
   "title": "Portfolio Tracker",
   "owner": "Vincent Nord Lundstr\u00f6m",
   "publicNote": "Anonymized stock trading data",
-  "generatedAt": "2026-12-29T10:00:30.241747+00:00",
+  "generatedAt": "2026-12-29T12:00:30.517530+00:00",
   "summary": {
     "accounts": 1,
     "holdings": 14,
     "totalAllocationPercent": 100.0,
-    "ytdPerformancePercent": 15.45
+    "ytdPerformancePercent": 15.44
   },
   "accounts": [
     {
@@ -18,22 +18,22 @@
           "name": "Investor B",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 148.83,
-          "allocationPercent": 23.78
+          "performancePercent": 148.8,
+          "allocationPercent": 23.77
         },
         {
           "name": "MPC Container Ships",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 28.34,
-          "allocationPercent": 13.07
+          "performancePercent": 28.35,
+          "allocationPercent": 13.06
         },
         {
           "name": "AstraZeneca",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 25.41,
-          "allocationPercent": 9.88
+          "performancePercent": 25.51,
+          "allocationPercent": 9.89
         },
         {
           "name": "Taiwan Semicond Mfg Co",
@@ -46,8 +46,8 @@
           "name": "Rolls-Royce Holdings PLC",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 32.03,
-          "allocationPercent": 7.97
+          "performancePercent": 31.84,
+          "allocationPercent": 7.96
         },
         {
           "name": "Alphabet Inc Class C",
@@ -60,22 +60,22 @@
           "name": "TORM A",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 36.89,
-          "allocationPercent": 5.5
+          "performancePercent": 37.25,
+          "allocationPercent": 5.52
         },
         {
           "name": "Evolution",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -42.17,
-          "allocationPercent": 4.86
+          "performancePercent": -42.24,
+          "allocationPercent": 4.85
         },
         {
           "name": "Nordea",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -4.34,
-          "allocationPercent": 4.79
+          "performancePercent": -4.16,
+          "allocationPercent": 4.8
         },
         {
           "name": "IonQ",
@@ -109,8 +109,8 @@
           "name": "Saxlund Group",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": -96.22,
-          "allocationPercent": 0.94
+          "performancePercent": -96.13,
+          "allocationPercent": 0.96
         }
       ],
       "allocationPercent": 100.0
@@ -159,7 +159,7 @@
       "priceCurrency": "NOK",
       "sellPerformancePercent": 17.46,
       "matchedHoldingPeriodDays": 93,
-      "portfolioImpactPercent": 5.18
+      "portfolioImpactPercent": 5.17
     },
     {
       "name": "ALPHABET INC SHS CL C",
