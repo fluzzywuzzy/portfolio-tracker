@@ -2,7 +2,7 @@
   "title": "Portfolio Tracker",
   "owner": "Vincent Nord Lundstr\u00f6m",
   "publicNote": "Anonymized stock trading data",
-  "generatedAt": "2026-12-31T10:00:30.445333+00:00",
+  "generatedAt": "2026-12-31T12:00:30.446385+00:00",
   "summary": {
     "accounts": 1,
     "holdings": 14,
@@ -25,8 +25,8 @@
           "name": "MPC Container Ships",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 30.83,
-          "allocationPercent": 13.23
+          "performancePercent": 30.79,
+          "allocationPercent": 13.22
         },
         {
           "name": "AstraZeneca",
@@ -46,8 +46,8 @@
           "name": "Rolls-Royce Holdings PLC",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 30.4,
-          "allocationPercent": 7.82
+          "performancePercent": 30.55,
+          "allocationPercent": 7.83
         },
         {
           "name": "Alphabet Inc Class C",
@@ -60,8 +60,8 @@
           "name": "TORM A",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 41.29,
-          "allocationPercent": 5.64
+          "performancePercent": 41.09,
+          "allocationPercent": 5.63
         },
         {
           "name": "Evolution",
