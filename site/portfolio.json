@@ -2,7 +2,7 @@
   "title": "Portfolio Tracker",
   "owner": "Vincent Nord Lundstr\u00f6m",
   "publicNote": "Anonymized stock trading data",
-  "generatedAt": "2027-01-01T10:00:30.460635+00:00",
+  "generatedAt": "2027-01-01T12:00:30.448966+00:00",
   "summary": {
     "accounts": 1,
     "holdings": 14,
@@ -25,8 +25,8 @@
           "name": "MPC Container Ships",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 31.02,
-          "allocationPercent": 13.26
+          "performancePercent": 30.93,
+          "allocationPercent": 13.25
         },
         {
           "name": "AstraZeneca",
@@ -46,7 +46,7 @@
           "name": "Rolls-Royce Holdings PLC",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 31.09,
+          "performancePercent": 31.0,
           "allocationPercent": 7.86
         },
         {
@@ -54,7 +54,7 @@
           "ticker": null,
           "type": "STOCK",
           "performancePercent": -10.59,
-          "allocationPercent": 7.78
+          "allocationPercent": 7.79
         },
         {
           "name": "TORM A",
@@ -68,7 +68,7 @@
           "ticker": null,
           "type": "STOCK",
           "performancePercent": -41.84,
-          "allocationPercent": 4.85
+          "allocationPercent": 4.86
         },
         {
           "name": "Nordea",
@@ -159,7 +159,7 @@
       "priceCurrency": "NOK",
       "sellPerformancePercent": 17.46,
       "matchedHoldingPeriodDays": 93,
-      "portfolioImpactPercent": 5.14
+      "portfolioImpactPercent": 5.15
     },
     {
       "name": "ALPHABET INC SHS CL C",
