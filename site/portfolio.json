@@ -2,7 +2,7 @@
   "title": "Portfolio Tracker",
   "owner": "Vincent Nord Lundstr\u00f6m",
   "publicNote": "Anonymized stock trading data",
-  "generatedAt": "2027-01-01T15:00:30.417640+00:00",
+  "generatedAt": "2027-01-01T18:00:30.436290+00:00",
   "summary": {
     "accounts": 1,
     "holdings": 14,
@@ -25,7 +25,7 @@
           "name": "MPC Container Ships",
           "ticker": null,
           "type": "STOCK",
-          "performancePercent": 30.97,
+          "performancePercent": 30.93,
           "allocationPercent": 13.25
         },
         {
@@ -159,7 +159,7 @@
       "priceCurrency": "NOK",
       "sellPerformancePercent": 17.46,
       "matchedHoldingPeriodDays": 93,
-      "portfolioImpactPercent": 5.14
+      "portfolioImpactPercent": 5.15
     },
     {
       "name": "ALPHABET INC SHS CL C",
